@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-900 text-white font-body;
+}
+
+.card {
+  @apply bg-slate-800/80 backdrop-blur rounded-2xl p-4 border border-slate-700 shadow-lg;
+}
+
+.section-title {
+  @apply flex items-center gap-2 text-sm uppercase tracking-wide text-slate-400 font-semibold;
+}
+
+.badge {
+  @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold uppercase;
+}
+
+.badge-easy {
+  @apply badge bg-easy/20 text-easy;
+}
+
+.badge-medium {
+  @apply badge bg-medium/20 text-medium;
+}
+
+.badge-hard {
+  @apply badge bg-hard/20 text-hard;
+}

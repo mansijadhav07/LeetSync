@@ -1,0 +1,9 @@
+node_modules
+.DS_Store
+dist
+extension/dist
+server/dist
+coverage
+.env
+.env.*
+logs

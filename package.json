@@ -1,0 +1,25 @@
+{
+  "name": "leetcode-github-sync",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "extension",
+    "server"
+  ],
+  "scripts": {
+    "format": "prettier --write .",
+    "lint": "eslint .",
+    "typecheck": "tsc -b",
+    "build": "npm run build -w extension && npm run build -w server",
+    "dev:extension": "npm run dev -w extension",
+    "dev:server": "npm run dev -w server"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-react": "^7.34.1",
+    "prettier": "^3.2.5",
+    "typescript": "^5.4.3"
+  }
+}

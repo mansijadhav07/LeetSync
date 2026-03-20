@@ -1,0 +1,11 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": "./src",
+    "jsx": "react-jsx",
+    "outDir": "dist/types",
+    "types": ["chrome"]
+  },
+  "include": ["src/**/*", "vite-env.d.ts"],
+  "references": []
+}
